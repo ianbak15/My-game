@@ -15,10 +15,16 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("3_wk1on")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wk1on")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_7wud7")
 }],
 "loop": true,
 "name": &"default",
-"speed": 5.0
+"speed": 4.0
 }]
 
 [sub_resource type="Animation" id="Animation_348n5"]
@@ -58,7 +64,7 @@ _data = {
 position = Vector2(31, 39)
 sprite_frames = SubResource("SpriteFrames_h4qhm")
 autoplay = "default"
-frame = 2
+frame_progress = 0.9119979
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {
